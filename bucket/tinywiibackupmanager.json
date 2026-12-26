@@ -1,5 +1,5 @@
 {
-    "version": "6.2.0",
+    "version": "6.3.0",
     "description": "A tiny game backup and homebrew app manager for the Wii",
     "homepage": "https://github.com/mq1/TinyWiiBackupManager",
     "license": "GPL-3.0-only",
@@ -37,16 +37,16 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.2.0/TinyWiiBackupManager-v6.2.0-windows-x64.exe#/TinyWiiBackupManager-portable.exe",
-            "hash": "4068fcfe3de2a6e9ee9b18e48c1f2518482de804a51008f3b2c13e6386f408d6"
+            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.3.0/TinyWiiBackupManager-v6.3.0-windows-x64.exe#/TinyWiiBackupManager-portable.exe",
+            "hash": "b279df2043e59c6da51e3d76f0654e92d47abc27b04aa2f3584bd0ba53cb0a19"
         },
         "arm64": {
-            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.2.0/TinyWiiBackupManager-v6.2.0-windows-arm64.exe#/TinyWiiBackupManager-portable.exe",
-            "hash": "0536217407e731b3147af7aa5f6a5ab3b0b06ed5e8499742a622f23c996159f3"
+            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.3.0/TinyWiiBackupManager-v6.3.0-windows-arm64.exe#/TinyWiiBackupManager-portable.exe",
+            "hash": "bcd9b943d764086d999d240c3d942adbee94de372bea58af985276cab578da11"
         },
         "32bit": {
-            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.2.0/TinyWiiBackupManager-v6.2.0-windows-x86.exe#/TinyWiiBackupManager-portable.exe",
-            "hash": "14b6d9d9ebcb3bd218da6bd6b6dab957fc4006895637b64cdda10bf53d200ba4"
+            "url": "https://github.com/mq1/TinyWiiBackupManager/releases/download/v6.3.0/TinyWiiBackupManager-v6.3.0-windows-x86.exe#/TinyWiiBackupManager-portable.exe",
+            "hash": "165c3500221ac4e323352cc2e68cf139f6ce7371e6659ad6085b020def649c91"
         }
     },
     "checkver": "github",
